@@ -3,6 +3,11 @@
 	max-width: 260px;
 }
 
+.lp-replace-input {
+	min-height: 32px;
+	resize: vertical;
+}
+
 .lp-spinner {
 	float: none;
 	margin: 0 0 0 6px;
@@ -12,6 +17,12 @@
 .lp-result {
 	margin-top: 6px;
 	font-size: 13px;
+}
+
+.lp-result-list {
+	margin: 4px 0 0;
+	padding-left: 16px;
+	list-style: disc;
 }
 
 .lp-success {
