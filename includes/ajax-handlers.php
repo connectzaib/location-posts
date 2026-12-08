@@ -72,7 +72,7 @@ function location_posts_ajax_duplicate() {
 add_action( 'wp_ajax_location_posts_duplicate', 'location_posts_ajax_duplicate' );
 
 /**
- * Copies all post meta from the source page to the duplicated page and updates Yoast SEO meta fields.
+ * Copies all post meta from the source page to the duplicated page and updates Yoast SEO and ACF text fields.
  */
 function location_posts_copy_post_meta( $source_id, $target_id, $search, $replace ) {
 	$meta_keys = get_post_custom_keys( $source_id );
@@ -81,26 +81,114 @@ function location_posts_copy_post_meta( $source_id, $target_id, $search, $replac
 		return;
 	}
 
-	$excluded_keys = array( '_edit_lock', '_edit_last' );
-	$replace_keys  = array( '_yoast_wpseo_title', '_yoast_wpseo_metadesc' );
+	$excluded_keys  = array( '_edit_lock', '_edit_last' );
+	$acf_rules      = location_posts_get_acf_replace_rules();
+	$exact_keys     = array_merge( array( '_yoast_wpseo_title', '_yoast_wpseo_metadesc' ), $acf_rules['exact'] );
+	$regex_patterns = $acf_rules['patterns'];
 
 	foreach ( $meta_keys as $meta_key ) {
 		if ( in_array( $meta_key, $excluded_keys, true ) ) {
 			continue;
 		}
 
-		$meta_values = get_post_custom_values( $meta_key, $source_id );
+		$should_replace = location_posts_should_replace_meta_key( $meta_key, $exact_keys, $regex_patterns );
+		$meta_values    = get_post_custom_values( $meta_key, $source_id );
 
 		foreach ( $meta_values as $meta_value ) {
 			$meta_value = maybe_unserialize( $meta_value );
 
-			if ( in_array( $meta_key, $replace_keys, true ) && is_string( $meta_value ) ) {
+			if ( $should_replace && is_string( $meta_value ) ) {
 				$meta_value = str_ireplace( $search, $replace, $meta_value );
 			}
 
 			add_post_meta( $target_id, $meta_key, $meta_value );
 		}
 	}
+}
+
+/**
+ * Parses acf-export.json to collect text-based ACF field keys and repeater sub-field patterns.
+ */
+function location_posts_get_acf_replace_rules() {
+	$rules = array(
+		'exact'    => array(),
+		'patterns' => array(),
+	);
+
+	$export_file = LOCATION_POSTS_PATH . 'acf-export.json';
+
+	if ( ! file_exists( $export_file ) ) {
+		return $rules;
+	}
+
+	$groups = json_decode( file_get_contents( $export_file ), true );
+
+	if ( ! is_array( $groups ) ) {
+		return $rules;
+	}
+
+	$text_types = array( 'text', 'textarea', 'wysiwyg', 'url', 'email' );
+
+	foreach ( $groups as $group ) {
+		if ( empty( $group['fields'] ) || ! is_array( $group['fields'] ) ) {
+			continue;
+		}
+
+		location_posts_collect_acf_fields( $group['fields'], '', false, $text_types, $rules );
+	}
+
+	return $rules;
+}
+
+/**
+ * Recursively collects exact meta keys and regex patterns from ACF field definitions.
+ */
+function location_posts_collect_acf_fields( $fields, $prefix, $is_repeater, $text_types, &$rules ) {
+	foreach ( $fields as $field ) {
+		$name = $field['name'] ?? '';
+		$type = $field['type'] ?? '';
+
+		if ( '' === $name ) {
+			continue;
+		}
+
+		if ( in_array( $type, $text_types, true ) ) {
+			if ( $is_repeater ) {
+				$rules['patterns'][] = "/^$prefix$name$/";
+			} else {
+				$rules['exact'][] = "$prefix$name";
+			}
+			continue;
+		}
+
+		if ( 'repeater' === $type && ! empty( $field['sub_fields'] ) ) {
+			$next_prefix = "$prefix$name" . '_\d+_';
+			location_posts_collect_acf_fields( $field['sub_fields'], $next_prefix, true, $text_types, $rules );
+			continue;
+		}
+
+		if ( 'group' === $type && ! empty( $field['sub_fields'] ) ) {
+			$next_prefix = "$prefix$name" . '_';
+			location_posts_collect_acf_fields( $field['sub_fields'], $next_prefix, $is_repeater, $text_types, $rules );
+		}
+	}
+}
+
+/**
+ * Checks whether a meta key should receive search and replace.
+ */
+function location_posts_should_replace_meta_key( $meta_key, $exact_keys, $regex_patterns ) {
+	if ( in_array( $meta_key, $exact_keys, true ) ) {
+		return true;
+	}
+
+	foreach ( $regex_patterns as $pattern ) {
+		if ( 1 === preg_match( $pattern, $meta_key ) ) {
+			return true;
+		}
+	}
+
+	return false;
 }
 
 /**

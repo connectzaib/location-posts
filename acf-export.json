@@ -1,0 +1,359 @@
+
+[
+    {
+        "key": "group_6b17bf9003406",
+        "title": "Linen Rental Location Page",
+        "fields": [
+            {
+                "key": "field_6b17c1cda4b24",
+                "label": "Linen Rental Location Section",
+                "name": "",
+                "type": "tab",
+                "instructions": "",
+                "required": 0,
+                "conditional_logic": 0,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "placement": "top",
+                "endpoint": 0
+            },
+            {
+                "key": "field_6b17bfbca6d32",
+                "label": "Linen Rental Location Sub Heading",
+                "name": "linen_rental_location_sub_heading",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "conditional_logic": 0,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "Linen Rental Location",
+                "placeholder": "",
+                "prepend": "",
+                "append": "",
+                "maxlength": ""
+            },
+            {
+                "key": "field_6b17bff2a6d33",
+                "label": "Linen Rental Location Heading",
+                "name": "linen_rental_location_heading",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "conditional_logic": 0,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "Chair Cover Rentals - Sashes, Linen, Tablecloth Rental Serving Auburn Hills, Mi",
+                "placeholder": "",
+                "prepend": "",
+                "append": "",
+                "maxlength": ""
+            },
+            {
+                "key": "field_6b17c04aa6d34",
+                "label": "Linen Rental Location Content",
+                "name": "linen_rental_location_content",
+                "type": "wysiwyg",
+                "instructions": "",
+                "required": 0,
+                "conditional_logic": 0,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "Whether you need help with style, design or selection, we at Perry's Tents &amp; Events can help give your next event some pizazz with our colorful, vibrant, and elegant <strong>linens<\/strong>, <strong>sashes<\/strong>, and <strong>chair covers<\/strong>. If you just need one just one tablecloth, or a 1,000, we have the inventory and selection to really make your event a one-of-a-kind experience. From your favorite colors, school colors, baby gender colors, to everything in between-- we here at Perry's Tents and events have you covered with an array of styles, sizes, and fabrics for your event in Auburn Hills.\r\n\r\nWith over 33 colors and up to 15 sizes of linen, 7+ chair cover and 20+ sash colors, we have the selection to make you function one your guests will be certain to remember. From simple to sophisticated we have the linen for your <a href=\"https:\/\/targetmarketing-betasite-02.com\/Perrystentsandevents\/events\/weddings\/\">Wedding or Shower<\/a>, <a href=\"https:\/\/targetmarketing-betasite-02.com\/Perrystentsandevents\/events\/anniversaries\/\">Anniversary<\/a>, <a href=\"https:\/\/targetmarketing-betasite-02.com\/Perrystentsandevents\/events\/graduations\/\">Graduation<\/a>, <a href=\"https:\/\/targetmarketing-betasite-02.com\/Perrystentsandevents\/events\/birthdays\/\">Birthday<\/a>, <a href=\"https:\/\/targetmarketing-betasite-02.com\/Perrystentsandevents\/events\/reunions\/\">Reunion<\/a>, or <a href=\"https:\/\/targetmarketing-betasite-02.com\/Perrystentsandevents\/events\/corporate-events\/\">Corporate Event<\/a>. Call one of our talented sales representatives to help you design a look and style that is long remembered.",
+                "tabs": "all",
+                "toolbar": "full",
+                "media_upload": 1,
+                "delay": 0
+            },
+            {
+                "key": "field_6b17c06ba6d35",
+                "label": "Linen Rental Location Image",
+                "name": "linen_rental_location_image",
+                "type": "image",
+                "instructions": "",
+                "required": 0,
+                "conditional_logic": 0,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "return_format": "id",
+                "preview_size": "medium",
+                "library": "all",
+                "min_width": "",
+                "min_height": "",
+                "min_size": "",
+                "max_width": "",
+                "max_height": "",
+                "max_size": "",
+                "mime_types": "",
+                "default_value": 310
+            },
+            {
+                "key": "field_6b17c1e1a4b25",
+                "label": "Color Guides Section",
+                "name": "",
+                "type": "tab",
+                "instructions": "",
+                "required": 0,
+                "conditional_logic": 0,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "placement": "top",
+                "endpoint": 0
+            },
+            {
+                "key": "field_6b17c0fd52b22",
+                "label": "Color Guides Sub Heading",
+                "name": "color_guides_sub_heading",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "conditional_logic": 0,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "Linen Color Guides",
+                "placeholder": "",
+                "prepend": "",
+                "append": "",
+                "maxlength": ""
+            },
+            {
+                "key": "field_6b17c11552b23",
+                "label": "Color Guides Heading",
+                "name": "color_guides_heading",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "conditional_logic": 0,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "Chair Cover and Linen Color Guides",
+                "placeholder": "",
+                "prepend": "",
+                "append": "",
+                "maxlength": ""
+            },
+            {
+                "key": "field_6b17c13352b24",
+                "label": "Color Guides Content",
+                "name": "color_guides_content",
+                "type": "wysiwyg",
+                "instructions": "",
+                "required": 0,
+                "conditional_logic": 0,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "Check out our color guides below to see our amazing collection of colors!",
+                "tabs": "all",
+                "toolbar": "full",
+                "media_upload": 1,
+                "delay": 0
+            },
+            {
+                "key": "field_6b17c16b52b25",
+                "label": "Color Guides Repeater",
+                "name": "color_guides_repeater",
+                "type": "repeater",
+                "instructions": "",
+                "required": 0,
+                "conditional_logic": 0,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "collapsed": "",
+                "min": 1,
+                "max": 0,
+                "layout": "table",
+                "button_label": "",
+                "sub_fields": [
+                    {
+                        "key": "field_6b17c18152b26",
+                        "label": "Color Guides Box Heading",
+                        "name": "color_guides_box_heading",
+                        "type": "text",
+                        "instructions": "",
+                        "required": 0,
+                        "conditional_logic": 0,
+                        "wrapper": {
+                            "width": "",
+                            "class": "",
+                            "id": ""
+                        },
+                        "default_value": "Polyester Linen Color Guide",
+                        "placeholder": "",
+                        "prepend": "",
+                        "append": "",
+                        "maxlength": ""
+                    },
+                    {
+                        "key": "field_6b17c18f52b27",
+                        "label": "Color Guides Box Link",
+                        "name": "color_guides_box_link",
+                        "type": "url",
+                        "instructions": "",
+                        "required": 0,
+                        "conditional_logic": 0,
+                        "wrapper": {
+                            "width": "",
+                            "class": "",
+                            "id": ""
+                        },
+                        "default_value": "https:\/\/targetmarketing-betasite-02.com\/Perrystentsandevents\/wp-content\/uploads\/2026\/12\/perryspolyesterguide_2014.pdf",
+                        "placeholder": ""
+                    }
+                ]
+            },
+            {
+                "key": "field_6b17c1f5a4b26",
+                "label": "Gallery Section",
+                "name": "",
+                "type": "tab",
+                "instructions": "",
+                "required": 0,
+                "conditional_logic": 0,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "placement": "top",
+                "endpoint": 0
+            },
+            {
+                "key": "field_6b17c22aa4b27",
+                "label": "Gallery Subtitle",
+                "name": "gallery_subtitle",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "conditional_logic": 0,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "PRODUCT GALLERY",
+                "placeholder": "",
+                "prepend": "",
+                "append": "",
+                "maxlength": ""
+            },
+            {
+                "key": "field_6b17c230a4b28",
+                "label": "Gallery Main Title",
+                "name": "gallery_main_title",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "conditional_logic": 0,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "Linens, Sashes & Chair Covers",
+                "placeholder": "",
+                "prepend": "",
+                "append": "",
+                "maxlength": ""
+            },
+            {
+                "key": "field_6b17c237a4b29",
+                "label": "Image",
+                "name": "gallery_image_linen_rental_location",
+                "type": "gallery",
+                "instructions": "",
+                "required": 0,
+                "conditional_logic": 0,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "return_format": "id",
+                "preview_size": "medium",
+                "insert": "append",
+                "library": "all",
+                "min": "",
+                "max": "",
+                "min_width": "",
+                "min_height": "",
+                "min_size": "",
+                "max_width": "",
+                "max_height": "",
+                "max_size": "",
+                "mime_types": "",
+                "default_value": [
+                    310,
+                    1308,
+                    1306,
+                    1294
+                ]
+            },
+            {
+                "key": "field_6b17c25ca4b2a",
+                "label": "Gallery content",
+                "name": "gallery_content",
+                "type": "wysiwyg",
+                "instructions": "",
+                "required": 0,
+                "conditional_logic": 0,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "From chair covers, linens, tents, and tables and chairs to serving items, plates, glasses, and wedding accessories, Perry's Tents and Events can rent the appropriate items across its entire product range to make your event a great success.",
+                "tabs": "all",
+                "toolbar": "full",
+                "media_upload": 1,
+                "delay": 0
+            }
+        ],
+        "location": [
+            [
+                {
+                    "param": "page_template",
+                    "operator": "==",
+                    "value": "page-templates\/linen-rentals-location.php"
+                }
+            ]
+        ],
+        "menu_order": 0,
+        "position": "normal",
+        "style": "default",
+        "label_placement": "top",
+        "instruction_placement": "label",
+        "hide_on_screen": "",
+        "active": true,
+        "description": ""
+    }
+]
