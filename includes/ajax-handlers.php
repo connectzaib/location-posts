@@ -30,13 +30,18 @@ function location_posts_ajax_duplicate() {
 		wp_send_json_error( 'Page not found.' );
 	}
 
-	$new_title   = str_ireplace( $search, $replace, $original->post_title );
-	$new_content = str_ireplace( $search, $replace, $original->post_content );
-	$new_excerpt = str_ireplace( $search, $replace, $original->post_excerpt );
+	$title_count   = 0;
+	$content_count = 0;
+	$excerpt_count = 0;
+	$slug_count    = 0;
 
-	$new_slug = str_ireplace( $search, $replace, $original->post_name );
+	$new_title   = str_ireplace( $search, $replace, $original->post_title, $title_count );
+	$new_content = str_ireplace( $search, $replace, $original->post_content, $content_count );
+	$new_excerpt = str_ireplace( $search, $replace, $original->post_excerpt, $excerpt_count );
+
+	$new_slug = str_ireplace( $search, $replace, $original->post_name, $slug_count );
 	if ( $new_slug === $original->post_name ) {
-		$new_slug = str_ireplace( sanitize_title( $search ), sanitize_title( $replace ), $original->post_name );
+		$new_slug = str_ireplace( sanitize_title( $search ), sanitize_title( $replace ), $original->post_name, $slug_count );
 	}
 	$new_slug = sanitize_title( $new_slug );
 
@@ -57,34 +62,38 @@ function location_posts_ajax_duplicate() {
 		)
 	);
 
-	location_posts_copy_post_meta( $post_id, $new_post_id, $search, $replace );
+	$meta_count  = location_posts_copy_post_meta( $post_id, $new_post_id, $search, $replace );
 	location_posts_copy_post_taxonomies( $post_id, $new_post_id );
+
+	$total_count = $title_count + $content_count + $excerpt_count + $slug_count + $meta_count;
 
 	wp_send_json_success(
 		array(
-			'post_id'  => $new_post_id,
-			'title'    => get_the_title( $new_post_id ),
-			'edit_url' => get_edit_post_link( $new_post_id, 'raw' ),
-			'view_url' => get_permalink( $new_post_id ),
+			'post_id'            => $new_post_id,
+			'title'              => get_the_title( $new_post_id ),
+			'edit_url'           => get_edit_post_link( $new_post_id, 'raw' ),
+			'view_url'           => get_permalink( $new_post_id ),
+			'replacements_count' => $total_count,
 		)
 	);
 }
 add_action( 'wp_ajax_location_posts_duplicate', 'location_posts_ajax_duplicate' );
 
 /**
- * Copies all post meta from the source page to the duplicated page and updates Yoast SEO and ACF text fields.
+ * Copies all post meta from the source page to the duplicated page and returns the replacement count.
  */
 function location_posts_copy_post_meta( $source_id, $target_id, $search, $replace ) {
 	$meta_keys = get_post_custom_keys( $source_id );
 
 	if ( empty( $meta_keys ) ) {
-		return;
+		return 0;
 	}
 
 	$excluded_keys  = array( '_edit_lock', '_edit_last' );
 	$acf_rules      = location_posts_get_acf_replace_rules();
 	$exact_keys     = array_merge( array( '_yoast_wpseo_title', '_yoast_wpseo_metadesc' ), $acf_rules['exact'] );
 	$regex_patterns = $acf_rules['patterns'];
+	$meta_count     = 0;
 
 	foreach ( $meta_keys as $meta_key ) {
 		if ( in_array( $meta_key, $excluded_keys, true ) ) {
@@ -98,12 +107,16 @@ function location_posts_copy_post_meta( $source_id, $target_id, $search, $replac
 			$meta_value = maybe_unserialize( $meta_value );
 
 			if ( $should_replace && is_string( $meta_value ) ) {
-				$meta_value = str_ireplace( $search, $replace, $meta_value );
+				$field_count = 0;
+				$meta_value  = str_ireplace( $search, $replace, $meta_value, $field_count );
+				$meta_count += $field_count;
 			}
 
 			add_post_meta( $target_id, $meta_key, $meta_value );
 		}
 	}
+
+	return $meta_count;
 }
 
 /**

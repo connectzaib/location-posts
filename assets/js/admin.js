@@ -65,9 +65,10 @@ jQuery( document ).ready( function( $ ) {
 				},
 				success: function( response ) {
 					if ( response.success ) {
-						var data = response.data;
+						var data       = response.data;
+						var countLabel = 1 === data.replacements_count ? '1 replacement' : `${data.replacements_count} replacements`;
 						$resultList.append(
-							`<li><span class="lp-success">${data.title}:</span> ` +
+							`<li><span class="lp-success">${data.title} (${countLabel}):</span> ` +
 							`<a href="${data.edit_url}" target="_blank">Edit</a> | ` +
 							`<a href="${data.view_url}" target="_blank">View</a></li>`
 						);
