@@ -1,0 +1,25 @@
+.lp-input {
+	width: 100%;
+	max-width: 260px;
+}
+
+.lp-spinner {
+	float: none;
+	margin: 0 0 0 6px;
+	vertical-align: middle;
+}
+
+.lp-result {
+	margin-top: 6px;
+	font-size: 13px;
+}
+
+.lp-success {
+	color: #007017;
+	font-weight: 600;
+}
+
+.lp-error {
+	color: #d63638;
+	font-weight: 600;
+}
