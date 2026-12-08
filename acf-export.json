@@ -1,4 +1,3 @@
-
 [
     {
         "key": "group_6b17bf9003406",
@@ -71,7 +70,7 @@
                     "class": "",
                     "id": ""
                 },
-                "default_value": "Whether you need help with style, design or selection, we at Perry's Tents &amp; Events can help give your next event some pizazz with our colorful, vibrant, and elegant <strong>linens<\/strong>, <strong>sashes<\/strong>, and <strong>chair covers<\/strong>. If you just need one just one tablecloth, or a 1,000, we have the inventory and selection to really make your event a one-of-a-kind experience. From your favorite colors, school colors, baby gender colors, to everything in between-- we here at Perry's Tents and events have you covered with an array of styles, sizes, and fabrics for your event in Auburn Hills.\r\n\r\nWith over 33 colors and up to 15 sizes of linen, 7+ chair cover and 20+ sash colors, we have the selection to make you function one your guests will be certain to remember. From simple to sophisticated we have the linen for your <a href=\"https:\/\/targetmarketing-betasite-02.com\/Perrystentsandevents\/events\/weddings\/\">Wedding or Shower<\/a>, <a href=\"https:\/\/targetmarketing-betasite-02.com\/Perrystentsandevents\/events\/anniversaries\/\">Anniversary<\/a>, <a href=\"https:\/\/targetmarketing-betasite-02.com\/Perrystentsandevents\/events\/graduations\/\">Graduation<\/a>, <a href=\"https:\/\/targetmarketing-betasite-02.com\/Perrystentsandevents\/events\/birthdays\/\">Birthday<\/a>, <a href=\"https:\/\/targetmarketing-betasite-02.com\/Perrystentsandevents\/events\/reunions\/\">Reunion<\/a>, or <a href=\"https:\/\/targetmarketing-betasite-02.com\/Perrystentsandevents\/events\/corporate-events\/\">Corporate Event<\/a>. Call one of our talented sales representatives to help you design a look and style that is long remembered.",
+                "default_value": "Whether you need help with style, design or selection, we at Perry's Tents &amp; Events can help give your next event some pizazz with our colorful, vibrant, and elegant <strong>linens</strong>, <strong>sashes</strong>, and <strong>chair covers</strong>. If you just need one just one tablecloth, or a 1,000, we have the inventory and selection to really make your event a one-of-a-kind experience. From your favorite colors, school colors, baby gender colors, to everything in between-- we here at Perry's Tents and events have you covered with an array of styles, sizes, and fabrics for your event in Auburn Hills.\r\n\r\nWith over 33 colors and up to 15 sizes of linen, 7+ chair cover and 20+ sash colors, we have the selection to make you function one your guests will be certain to remember. From simple to sophisticated we have the linen for your <a href=\"https://targetmarketing-betasite-02.com/Perrystentsandevents/events/weddings/\">Wedding or Shower</a>, <a href=\"https://targetmarketing-betasite-02.com/Perrystentsandevents/events/anniversaries/\">Anniversary</a>, <a href=\"https://targetmarketing-betasite-02.com/Perrystentsandevents/events/graduations/\">Graduation</a>, <a href=\"https://targetmarketing-betasite-02.com/Perrystentsandevents/events/birthdays/\">Birthday</a>, <a href=\"https://targetmarketing-betasite-02.com/Perrystentsandevents/events/reunions/\">Reunion</a>, or <a href=\"https://targetmarketing-betasite-02.com/Perrystentsandevents/events/corporate-events/\">Corporate Event</a>. Call one of our talented sales representatives to help you design a look and style that is long remembered.",
                 "tabs": "all",
                 "toolbar": "full",
                 "media_upload": 1,
@@ -226,7 +225,7 @@
                             "class": "",
                             "id": ""
                         },
-                        "default_value": "https:\/\/targetmarketing-betasite-02.com\/Perrystentsandevents\/wp-content\/uploads\/2026\/12\/perryspolyesterguide_2014.pdf",
+                        "default_value": "https://targetmarketing-betasite-02.com/Perrystentsandevents/wp-content/uploads/2026/12/perryspolyesterguide_2014.pdf",
                         "placeholder": ""
                     }
                 ]
@@ -343,7 +342,375 @@
                 {
                     "param": "page_template",
                     "operator": "==",
-                    "value": "page-templates\/linen-rentals-location.php"
+                    "value": "page-templates/linen-rentals-location.php"
+                }
+            ]
+        ],
+        "menu_order": 0,
+        "position": "normal",
+        "style": "default",
+        "label_placement": "top",
+        "instruction_placement": "label",
+        "hide_on_screen": "",
+        "active": true,
+        "description": ""
+    },
+    {
+        "key": "group_6b17be9a88875",
+        "title": "Michigan Service Areas Location",
+        "fields": [
+            {
+                "key": "field_6b17be957c1ef",
+                "label": "Service Support Section",
+                "name": "",
+                "type": "tab",
+                "instructions": "",
+                "required": 0,
+                "conditional_logic": 0,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "placement": "top",
+                "endpoint": 0
+            },
+            {
+                "key": "field_6b17c21f4d309",
+                "label": "Subtitle",
+                "name": "support_subtitle",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "conditional_logic": 0,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": "",
+                "maxlength": ""
+            },
+            {
+                "key": "field_6b17c24b4d30a",
+                "label": "Heading",
+                "name": "support_heading",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "conditional_logic": 0,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": "",
+                "maxlength": ""
+            },
+            {
+                "key": "field_6b17c25f4d30b",
+                "label": "Description",
+                "name": "support_desc",
+                "type": "wysiwyg",
+                "instructions": "",
+                "required": 0,
+                "conditional_logic": 0,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "",
+                "tabs": "all",
+                "toolbar": "full",
+                "media_upload": 1,
+                "delay": 0
+            },
+            {
+                "key": "field_6b17c2794d30c",
+                "label": "Button Text (Optional)",
+                "name": "support_btn_text",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "conditional_logic": 0,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": "",
+                "maxlength": ""
+            },
+            {
+                "key": "field_6b17c2914d30d",
+                "label": "Button Page Link (Optional)",
+                "name": "support_btn_page",
+                "type": "page_link",
+                "instructions": "",
+                "required": 0,
+                "conditional_logic": 0,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "post_type": "",
+                "taxonomy": "",
+                "allow_null": 0,
+                "allow_archives": 1,
+                "multiple": 0
+            },
+            {
+                "key": "field_6b17c2a54d30e",
+                "label": "Section Image (Optional)",
+                "name": "support_image",
+                "type": "image",
+                "instructions": "",
+                "required": 0,
+                "conditional_logic": 0,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "return_format": "array",
+                "preview_size": "full",
+                "library": "all",
+                "min_width": "",
+                "min_height": "",
+                "min_size": "",
+                "max_width": "",
+                "max_height": "",
+                "max_size": "",
+                "mime_types": ""
+            },
+            {
+                "key": "field_6b17c2c04d30f",
+                "label": "Bottom Tagline",
+                "name": "support_bottom_text",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "conditional_logic": 0,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": "",
+                "maxlength": ""
+            },
+            {
+                "key": "field_6b17d37155f10",
+                "label": "Location Rental Supplies",
+                "name": "",
+                "type": "tab",
+                "instructions": "",
+                "required": 0,
+                "conditional_logic": 0,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "placement": "top",
+                "endpoint": 0
+            },
+            {
+                "key": "field_6b17d37e55f11",
+                "label": "Supplies Section Title",
+                "name": "loc_dir_title",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "conditional_logic": 0,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": "",
+                "maxlength": ""
+            },
+            {
+                "key": "field_6b17d39855f12",
+                "label": "Supplies Columns (Optional)",
+                "name": "loc_dir_items",
+                "type": "repeater",
+                "instructions": "",
+                "required": 0,
+                "conditional_logic": 0,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "collapsed": "",
+                "min": 0,
+                "max": 0,
+                "layout": "table",
+                "button_label": "",
+                "sub_fields": [
+                    {
+                        "key": "field_6b17d3a855f13",
+                        "label": "List",
+                        "name": "list",
+                        "type": "wysiwyg",
+                        "instructions": "",
+                        "required": 0,
+                        "conditional_logic": 0,
+                        "wrapper": {
+                            "width": "",
+                            "class": "",
+                            "id": ""
+                        },
+                        "default_value": "",
+                        "tabs": "all",
+                        "toolbar": "full",
+                        "media_upload": 1,
+                        "delay": 0
+                    }
+                ]
+            },
+            {
+                "key": "field_6b17e32e25bc6",
+                "label": "Location Additional Supplies",
+                "name": "",
+                "type": "tab",
+                "instructions": "",
+                "required": 0,
+                "conditional_logic": 0,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "placement": "top",
+                "endpoint": 0
+            },
+            {
+                "key": "field_6b17e33825bc7",
+                "label": "Additional Supplies Subtitle (Optional)",
+                "name": "loc_add_subtitle",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "conditional_logic": 0,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": "",
+                "maxlength": ""
+            },
+            {
+                "key": "field_6b17e36125bc8",
+                "label": "Additional Supplies Heading (Optional)",
+                "name": "loc_add_heading",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "conditional_logic": 0,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": "",
+                "maxlength": ""
+            },
+            {
+                "key": "field_6b17e79374905",
+                "label": "Additional Supplies Right Content",
+                "name": "loc_add_right_content",
+                "type": "wysiwyg",
+                "instructions": "",
+                "required": 0,
+                "conditional_logic": 0,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "<ul>\r\n \t<li>Chair cover rental Auburn Hills, MI</li>\r\n \t<li>linen rentals Auburn Hills, MI</li>\r\n \t<li>tablecloth rental Auburn Hills, MI</li>\r\n \t<li>napkin rental Auburn Hills, MI</li>\r\n \t<li>sash rental Auburn Hills, MI</li>\r\n \t<li>large and small tablecloth rentals</li>\r\n \t<li>folding chair cover rentals Auburn Hills, MI</li>\r\n \t<li>chair cover rentals near me</li>\r\n \t<li>linen rentals for weddings Auburn Hills, MI</li>\r\n \t<li>weddings</li>\r\n \t<li>parties</li>\r\n \t<li>corporate events</li>\r\n \t<li>reunions</li>\r\n \t<li>dinners</li>\r\n \t<li>banquets for Auburn Hills, MI</li>\r\n</ul>",
+                "tabs": "all",
+                "toolbar": "full",
+                "media_upload": 1,
+                "delay": 0
+            },
+            {
+                "key": "field_6b17f59820f27",
+                "label": "Location Gallery",
+                "name": "",
+                "type": "tab",
+                "instructions": "",
+                "required": 0,
+                "conditional_logic": 0,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "placement": "top",
+                "endpoint": 0
+            },
+            {
+                "key": "field_6b17f5cd20f2a",
+                "label": "Gallery Images (Optional)",
+                "name": "loc_gallery_images",
+                "type": "gallery",
+                "instructions": "",
+                "required": 0,
+                "conditional_logic": 0,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "return_format": "array",
+                "preview_size": "full",
+                "insert": "append",
+                "library": "all",
+                "min": "",
+                "max": "",
+                "min_width": "",
+                "min_height": "",
+                "min_size": "",
+                "max_width": "",
+                "max_height": "",
+                "max_size": "",
+                "mime_types": ""
+            }
+        ],
+        "location": [
+            [
+                {
+                    "param": "page_template",
+                    "operator": "==",
+                    "value": "page-templates/service-areas-michigan-location.php"
                 }
             ]
         ],
