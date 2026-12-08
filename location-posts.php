@@ -1,7 +1,7 @@
 <?php
 /**
  * Plugin Name: Location Posts
- * Description: Duplicate pages and perform case-sensitive search and replace on title, slug, and content.
+ * Description: Duplicate pages and perform case-insensitive search and replace on title, slug, and content.
  * Version: 1.0.0
  * Author: Cochran Law
  */
