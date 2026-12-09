@@ -1015,5 +1015,591 @@
         "hide_on_screen": "",
         "active": true,
         "description": ""
+    },
+    {
+        "key": "group_6b190f82c59ac",
+        "title": "Glassware Rentals Location Page",
+        "fields": [
+            {
+                "key": "field_6b191125051ed",
+                "label": "Linen Rental Location Section",
+                "name": "",
+                "type": "tab",
+                "instructions": "",
+                "required": 0,
+                "conditional_logic": 0,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "placement": "top",
+                "endpoint": 0
+            },
+            {
+                "key": "field_6b19112e051ee",
+                "label": "Linen Rental Location Sub Heading",
+                "name": "linen_rental_location_sub_heading",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "conditional_logic": 0,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "Glassware Rentals Location",
+                "placeholder": "",
+                "prepend": "",
+                "append": "",
+                "maxlength": ""
+            },
+            {
+                "key": "field_6b191136051ef",
+                "label": "Linen Rental Location Heading",
+                "name": "linen_rental_location_heading",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "conditional_logic": 0,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "Glassware Rentals - Wine, Champagne Glasses, Dinner Plates, Silverware Serving Auburn Hills, MI",
+                "placeholder": "",
+                "prepend": "",
+                "append": "",
+                "maxlength": ""
+            },
+            {
+                "key": "field_6b19113c051f0",
+                "label": "Linen Rental Location Content",
+                "name": "linen_rental_location_content",
+                "type": "wysiwyg",
+                "instructions": "",
+                "required": 0,
+                "conditional_logic": 0,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "From our standard line of glasses, perfect for every occasion, to our more elegant line, fantastic for elegant get-togethers, Perry's Tents &amp; Events has a wide variety of <strong>glassware rentals<\/strong> and <strong>serving pieces<\/strong> that can take your event to the next level!\r\n\r\nFor decades, perry's has maintained a large variety of dinnerware, silverware, and dinner plates for rental for any gathering - large or small. And when it comes to serving your guests, we can help you dress up that buffet line with our roll top chafing dishes, serving bowls, and platters. We also carry a <em>full line of trays<\/em> for serving, passing, busing and much more for your event. For more information call our sales representatives for more information or check out our gallery below!",
+                "tabs": "all",
+                "toolbar": "full",
+                "media_upload": 1,
+                "delay": 0
+            },
+            {
+                "key": "field_6b191143051f1",
+                "label": "Glassware Rentals Location image",
+                "name": "glassware_rentals_location_image",
+                "type": "image",
+                "instructions": "",
+                "required": 0,
+                "conditional_logic": 0,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "return_format": "id",
+                "preview_size": "medium",
+                "library": "all",
+                "min_width": "",
+                "min_height": "",
+                "min_size": "",
+                "max_width": "",
+                "max_height": "",
+                "max_size": "",
+                "mime_types": ""
+            },
+            {
+                "key": "field_6b191152051f2",
+                "label": "Gallery Section",
+                "name": "",
+                "type": "tab",
+                "instructions": "",
+                "required": 0,
+                "conditional_logic": 0,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "placement": "top",
+                "endpoint": 0
+            },
+            {
+                "key": "field_6b191164051f3",
+                "label": "Gallery Subtitle",
+                "name": "gallery_subtitle",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "conditional_logic": 0,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "PRODUCT GALLERY",
+                "placeholder": "",
+                "prepend": "",
+                "append": "",
+                "maxlength": ""
+            },
+            {
+                "key": "field_6b19116a051f4",
+                "label": "Gallery Main Title",
+                "name": "gallery_main_title",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "conditional_logic": 0,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "Glasses Available for Rental",
+                "placeholder": "",
+                "prepend": "",
+                "append": "",
+                "maxlength": ""
+            },
+            {
+                "key": "field_6b191171051f5",
+                "label": "Gallery Image Glassware Rentals",
+                "name": "gallery_image_glassware_rentals",
+                "type": "gallery",
+                "instructions": "",
+                "required": 0,
+                "conditional_logic": 0,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "return_format": "id",
+                "preview_size": "medium",
+                "insert": "append",
+                "library": "all",
+                "min": "",
+                "max": "",
+                "min_width": "",
+                "min_height": "",
+                "min_size": "",
+                "max_width": "",
+                "max_height": "",
+                "max_size": "",
+                "mime_types": ""
+            },
+            {
+                "key": "field_6b191183051f6",
+                "label": "Gallery content",
+                "name": "gallery_content",
+                "type": "wysiwyg",
+                "instructions": "",
+                "required": 0,
+                "conditional_logic": 0,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "From dinnerware, tents, and tables and chairs to serving items, plates, glasses, and wedding accessories, Perry's Tents and Events can rent the appropriate items across its entire product range to make your event a great success.\r\n\r\nContact our knowledgeable sales representatives at <a href=\"tel:+12483341577\">248-334-1577<\/a> for more information about our glassware and dinnerware rentals today!",
+                "tabs": "all",
+                "toolbar": "full",
+                "media_upload": 1,
+                "delay": 0
+            },
+            {
+                "key": "field_6b19118d051f7",
+                "label": "Location Additional Supplies",
+                "name": "",
+                "type": "tab",
+                "instructions": "",
+                "required": 0,
+                "conditional_logic": 0,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "placement": "top",
+                "endpoint": 0
+            },
+            {
+                "key": "field_6b19119b051f8",
+                "label": "Additional Supplies Subtitle Linen Rental",
+                "name": "additional_supplies_subtitle_linen_rental",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "conditional_logic": 0,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "PARTY RENTAL SUPPLIES",
+                "placeholder": "",
+                "prepend": "",
+                "append": "",
+                "maxlength": ""
+            },
+            {
+                "key": "field_6b1911a3051f9",
+                "label": "Additional Supplies Heading Linen Rental",
+                "name": "additional_supplies_heading_linen_rental",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "conditional_logic": 0,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "Some Additional Party Rental Supplies",
+                "placeholder": "",
+                "prepend": "",
+                "append": "",
+                "maxlength": ""
+            },
+            {
+                "key": "field_6b1911a8051fa",
+                "label": "Additional Supplies Right Content",
+                "name": "additional_supplies_right_content",
+                "type": "wysiwyg",
+                "instructions": "",
+                "required": 0,
+                "conditional_logic": 0,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "<ul>\r\n    <li>Banquets<\/li>\r\n    <li>Champagne Glass Rentals Auburn Hills, MI<\/li>\r\n    <li>Chinaware<\/li>\r\n    <li>Corporate Events<\/li>\r\n    <li>Dinner Plate Rentals Auburn Hills, MI<\/li>\r\n    <li>Dinners<\/li>\r\n    <li>Dinnerware<\/li>\r\n    <li>Dish Rentals<\/li>\r\n    <li>Flatware<\/li>\r\n    <li>Forks and Knives Rentals Auburn Hills, MI<\/li>\r\n    <li>Glass Rentals Auburn Hills, MI<\/li>\r\n    <li>Glasses for Parties<\/li>\r\n    <li>Glassware and Dinnerware Rental Price List<\/li>\r\n    <li>Glassware Rental Auburn Hills, MI<\/li>\r\n    <li>Parties<\/li>\r\n    <li>Platters<\/li>\r\n    <li>Reunions<\/li>\r\n    <li>Serving Bowls<\/li>\r\n    <li>Serving Pieces<\/li>\r\n    <li>Serving Trays Rental<\/li>\r\n    <li>Silverware Rentals<\/li>\r\n    <li>Stemware Rentals<\/li>\r\n    <li>Tableware<\/li>\r\n    <li>Vases<\/li>\r\n    <li>Weddings<\/li>\r\n    <li>Wine Glass Rentals Auburn Hills, MI<\/li>\r\n<\/ul>",
+                "tabs": "all",
+                "toolbar": "full",
+                "media_upload": 1,
+                "delay": 0
+            }
+        ],
+        "location": [
+            [
+                {
+                    "param": "page_template",
+                    "operator": "==",
+                    "value": "page-templates\/glassware-rentals-location.php"
+                }
+            ]
+        ],
+        "menu_order": 0,
+        "position": "normal",
+        "style": "default",
+        "label_placement": "top",
+        "instruction_placement": "label",
+        "hide_on_screen": "",
+        "active": true,
+        "description": ""
+    },
+    {
+        "key": "group_6b19192e031fa",
+        "title": "Pipe and Drape Rentals Location Page",
+        "fields": [
+            {
+                "key": "field_6b1919a7f7b70",
+                "label": "Linen Rental Location Section",
+                "name": "",
+                "type": "tab",
+                "instructions": "",
+                "required": 0,
+                "conditional_logic": 0,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "placement": "top",
+                "endpoint": 0
+            },
+            {
+                "key": "field_6b1919b8f7b71",
+                "label": "Linen Rental Location Sub Heading",
+                "name": "linen_rental_location_sub_heading",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "conditional_logic": 0,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "Pipe and Drape Rentals Location",
+                "placeholder": "",
+                "prepend": "",
+                "append": "",
+                "maxlength": ""
+            },
+            {
+                "key": "field_6b1919bdf7b72",
+                "label": "Linen Rental Location Heading",
+                "name": "linen_rental_location_heading",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "conditional_logic": 0,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "Pipe and Drape Rentals - Weddings, Events, Shows Serving Auburn Hills, MI",
+                "placeholder": "",
+                "prepend": "",
+                "append": "",
+                "maxlength": ""
+            },
+            {
+                "key": "field_6b1919c4f7b73",
+                "label": "Linen Rental Location Content",
+                "name": "linen_rental_location_content",
+                "type": "wysiwyg",
+                "instructions": "",
+                "required": 0,
+                "conditional_logic": 0,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "Have the ability to throw your party, stage an event, or show in any location with Perry's extensive selection of pipe and draping. Pipe and drap has the ability to transform any area to a classy, fun, and unique party space. Whether you are just covering an unsightly wall or converting your warehouse to an event room or expo area, let Perry's help you transform your venue to fit you needs. We have been in the pipe and drape rentals business for decades serving the Auburn Hills, MI area.\r\n\r\nWith drapes in a <strong>variety of colors<\/strong> and pipes in a <strong>multitude of sizes<\/strong>, you can be sure that Perry's Tents &amp; Events has the equipment to transform your <a href=\"https:\/\/targetmarketing-betasite-02.com\/Perrystentsandevents\/events\/weddings\/\">Wedding<\/a>, <a href=\"https:\/\/targetmarketing-betasite-02.com\/Perrystentsandevents\/events\/anniversaries\/\">Anniversary<\/a>, <a href=\"https:\/\/targetmarketing-betasite-02.com\/Perrystentsandevents\/events\/reunions\/\">Reunion<\/a>, or <a href=\"https:\/\/targetmarketing-betasite-02.com\/Perrystentsandevents\/events\/corporate-events\/\">Corporate Event<\/a> into a unique space that conveys elegance. <a href=\"https:\/\/targetmarketing-betasite-02.com\/Perrystentsandevents\/contact\/\">Contact us today<\/a> for more information on our pipe &amp; drape rental services!",
+                "tabs": "all",
+                "toolbar": "full",
+                "media_upload": 1,
+                "delay": 0
+            },
+            {
+                "key": "field_6b1919d0f7b74",
+                "label": "Pipe and Drape Rentals Location Image",
+                "name": "pipe_and_drape_rentals_location_image",
+                "type": "image",
+                "instructions": "",
+                "required": 0,
+                "conditional_logic": 0,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "return_format": "id",
+                "preview_size": "medium",
+                "library": "all",
+                "min_width": "",
+                "min_height": "",
+                "min_size": "",
+                "max_width": "",
+                "max_height": "",
+                "max_size": "",
+                "mime_types": ""
+            },
+            {
+                "key": "field_6b1919dcf7b75",
+                "label": "Gallery Section",
+                "name": "",
+                "type": "tab",
+                "instructions": "",
+                "required": 0,
+                "conditional_logic": 0,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "placement": "top",
+                "endpoint": 0
+            },
+            {
+                "key": "field_6b1919e4f7b76",
+                "label": "Gallery Subtitle",
+                "name": "gallery_subtitle",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "conditional_logic": 0,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "PRODUCT GALLERY",
+                "placeholder": "",
+                "prepend": "",
+                "append": "",
+                "maxlength": ""
+            },
+            {
+                "key": "field_6b1919eef7b77",
+                "label": "Gallery Main Title",
+                "name": "gallery_main_title",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "conditional_logic": 0,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "Pipe & Drape",
+                "placeholder": "",
+                "prepend": "",
+                "append": "",
+                "maxlength": ""
+            },
+            {
+                "key": "field_6b1919f8f7b78",
+                "label": "Gallery Image Pipe and Drape Rentals",
+                "name": "gallery_image_pipe_and_drape_rentals",
+                "type": "gallery",
+                "instructions": "",
+                "required": 0,
+                "conditional_logic": 0,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "return_format": "id",
+                "preview_size": "medium",
+                "insert": "append",
+                "library": "all",
+                "min": "",
+                "max": "",
+                "min_width": "",
+                "min_height": "",
+                "min_size": "",
+                "max_width": "",
+                "max_height": "",
+                "max_size": "",
+                "mime_types": ""
+            },
+            {
+                "key": "field_6b191a0df7b79",
+                "label": "Gallery content",
+                "name": "gallery_content",
+                "type": "wysiwyg",
+                "instructions": "",
+                "required": 0,
+                "conditional_logic": 0,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "To save money, an area can be temporarily transformed with pipe and drape using the variety of colors that we have available instead of renting a room. Empty space in a warehouse or storage space in a company or school can be adored with pipe and drape for meetings and events. Schools can use their gyms for events in the same way. Change the look and feel of a ballroom to match the theme of your event. Areas that are too large for a small group can be made more functional by partitioning the room with our pipe and drape rentals.\r\n\r\nContact our knowledgeable sales representatives at <a href=\"tel:+12483341577\">248-334-1577<\/a> for more information about our pipe &amp; drape rentals and other products, today!",
+                "tabs": "all",
+                "toolbar": "full",
+                "media_upload": 1,
+                "delay": 0
+            },
+            {
+                "key": "field_6b191a16f7b7a",
+                "label": "Location Additional Supplies",
+                "name": "",
+                "type": "tab",
+                "instructions": "",
+                "required": 0,
+                "conditional_logic": 0,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "placement": "top",
+                "endpoint": 0
+            },
+            {
+                "key": "field_6b191a21f7b7b",
+                "label": "Additional Supplies Subtitle Linen Rental",
+                "name": "additional_supplies_subtitle_linen_rental",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "conditional_logic": 0,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "PARTY RENTAL SUPPLIES",
+                "placeholder": "",
+                "prepend": "",
+                "append": "",
+                "maxlength": ""
+            },
+            {
+                "key": "field_6b191a29f7b7c",
+                "label": "Additional Supplies Heading Linen Rental",
+                "name": "additional_supplies_heading_linen_rental",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "conditional_logic": 0,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "Some Additional Party Rental Supplies",
+                "placeholder": "",
+                "prepend": "",
+                "append": "",
+                "maxlength": ""
+            },
+            {
+                "key": "field_6b191a2ff7b7d",
+                "label": "Additional Supplies Right Content",
+                "name": "additional_supplies_right_content",
+                "type": "wysiwyg",
+                "instructions": "",
+                "required": 0,
+                "conditional_logic": 0,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "<ul>\r\n    <li>Conventions<\/li>\r\n    <li>Event Pipe and Drape Rentals Auburn Hills, MI<\/li>\r\n    <li>Exhibit Pipe and Drape Rentals Auburn Hills, MI<\/li>\r\n    <li>Expo Pipe and Drape Rental Auburn Hills, MI<\/li>\r\n    <li>Pipe and Drape Rental Price List<\/li>\r\n    <li>Show Pipe and Drape Rental Auburn Hills, MI<\/li>\r\n    <li>Wedding Pipe and Drape Rentals Auburn Hills, MI<\/li>\r\n<\/ul>",
+                "tabs": "all",
+                "toolbar": "full",
+                "media_upload": 1,
+                "delay": 0
+            }
+        ],
+        "location": [
+            [
+                {
+                    "param": "page_template",
+                    "operator": "==",
+                    "value": "page-templates\/pipe-and-drape-rentals-location-page.php"
+                }
+            ]
+        ],
+        "menu_order": 0,
+        "position": "normal",
+        "style": "default",
+        "label_placement": "top",
+        "instruction_placement": "label",
+        "hide_on_screen": "",
+        "active": true,
+        "description": ""
     }
 ]
