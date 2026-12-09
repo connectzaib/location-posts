@@ -722,5 +722,298 @@
         "hide_on_screen": "",
         "active": true,
         "description": ""
+    },
+    {
+        "key": "group_6b17ea2278c54",
+        "title": "Dance Floor Rentals Location Page",
+        "fields": [
+            {
+                "key": "field_6b17eb7e3b7e6",
+                "label": "Linen Rental Location Section",
+                "name": "",
+                "type": "tab",
+                "instructions": "",
+                "required": 0,
+                "conditional_logic": 0,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "placement": "top",
+                "endpoint": 0
+            },
+            {
+                "key": "field_6b17eb863b7e7",
+                "label": "Linen Rental Location Sub Heading",
+                "name": "linen_rental_location_sub_heading",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "conditional_logic": 0,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "Dance Floor Rental Location",
+                "placeholder": "",
+                "prepend": "",
+                "append": "",
+                "maxlength": ""
+            },
+            {
+                "key": "field_6b17ebdd3b7e8",
+                "label": "Linen Rental Location Heading",
+                "name": "linen_rental_location_heading",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "conditional_logic": 0,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "Event Floor Rentals \u2013 Dance Floor Rental \u2013 Unique Rustic Tables Allen Park, Mi",
+                "placeholder": "",
+                "prepend": "",
+                "append": "",
+                "maxlength": ""
+            },
+            {
+                "key": "field_6b17ebe43b7e9",
+                "label": "Linen Rental Location Content",
+                "name": "linen_rental_location_content",
+                "type": "wysiwyg",
+                "instructions": "",
+                "required": 0,
+                "conditional_logic": 0,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "<h2>Get Your Party, Wedding, or Event Going With Perry's Tents and Events!<\/h2>\r\nEvent flooring has a big effect on the success of an event. For use under a tent, temporary outdoor flooring, or a stunning dance floor, Perry's event floor rentals can to transform a venue with its wide array of flooring options and installation services.\r\n\r\nOr if you looking to give the guests of honor, be it a wedding party, band, or speakers a place in the spotlight, Perry's can also provide you with a raised platform or stage risers. Our professional team will come and do stage set-up and take-down so you can be sure that your platform fits your needs perfectly.\r\n\r\nPerry's can also provide unique rustic, farm or harvest tables to complement a barn wedding, for example. Our portable bars that can be configured to fit perfectly for any size bar service in any location! Perry's Tents &amp; Events prides itself as a single source rental company for parties, weddings, events, graduations, groundbreakings, trade shows and much more. Be sure to contact our sales representatives today via phone or e-mail to get more information today!",
+                "tabs": "all",
+                "toolbar": "full",
+                "media_upload": 1,
+                "delay": 0
+            },
+            {
+                "key": "field_6b17ebeb3b7ea",
+                "label": "Dance Floor Rentals Location image",
+                "name": "dance_floor_rentals_location_image",
+                "type": "image",
+                "instructions": "",
+                "required": 0,
+                "conditional_logic": 0,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "return_format": "id",
+                "preview_size": "medium",
+                "library": "all",
+                "min_width": "",
+                "min_height": "",
+                "min_size": "",
+                "max_width": "",
+                "max_height": "",
+                "max_size": "",
+                "mime_types": ""
+            },
+            {
+                "key": "field_6b17ec100bb57",
+                "label": "Gallery Section",
+                "name": "",
+                "type": "tab",
+                "instructions": "",
+                "required": 0,
+                "conditional_logic": 0,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "placement": "top",
+                "endpoint": 0
+            },
+            {
+                "key": "field_6b17ec1f0bb58",
+                "label": "Gallery Subtitle",
+                "name": "gallery_subtitle",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "conditional_logic": 0,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "PRODUCT GALLERY",
+                "placeholder": "",
+                "prepend": "",
+                "append": "",
+                "maxlength": ""
+            },
+            {
+                "key": "field_6b17ec250bb59",
+                "label": "Gallery Main Title",
+                "name": "gallery_main_title",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "conditional_logic": 0,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "Dance Floors, Platforms & Bars",
+                "placeholder": "",
+                "prepend": "",
+                "append": "",
+                "maxlength": ""
+            },
+            {
+                "key": "field_6b17ec2f0bb5a",
+                "label": "Gallery Image Dance Floor Rentals",
+                "name": "gallery_image_dance_floor_rentals",
+                "type": "gallery",
+                "instructions": "",
+                "required": 0,
+                "conditional_logic": 0,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "return_format": "array",
+                "preview_size": "medium",
+                "insert": "append",
+                "library": "all",
+                "min": "",
+                "max": "",
+                "min_width": "",
+                "min_height": "",
+                "min_size": "",
+                "max_width": "",
+                "max_height": "",
+                "max_size": "",
+                "mime_types": ""
+            },
+            {
+                "key": "field_6b17ec390bb5b",
+                "label": "Gallery content",
+                "name": "gallery_content",
+                "type": "wysiwyg",
+                "instructions": "Contact our knowledgeable sales representatives at <a href=\"tel:+12483341577\">248-334-1577<\/a> for more information about our dance floors and other products, today!",
+                "required": 0,
+                "conditional_logic": 0,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "",
+                "tabs": "all",
+                "toolbar": "full",
+                "media_upload": 1,
+                "delay": 0
+            },
+            {
+                "key": "field_6b17fced13a4d",
+                "label": "Location Additional Supplies",
+                "name": "",
+                "type": "tab",
+                "instructions": "",
+                "required": 0,
+                "conditional_logic": 0,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "placement": "top",
+                "endpoint": 0
+            },
+            {
+                "key": "field_6b17fcf513a4e",
+                "label": "Additional Supplies Subtitle Linen Rental",
+                "name": "additional_supplies_subtitle_linen_rental",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "conditional_logic": 0,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "PARTY RENTAL SUPPLIES",
+                "placeholder": "",
+                "prepend": "",
+                "append": "",
+                "maxlength": ""
+            },
+            {
+                "key": "field_6b17fcfc13a4f",
+                "label": "Additional Supplies Heading Linen Rental",
+                "name": "additional_supplies_heading_linen_rental",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "conditional_logic": 0,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "Some Additional Party Rental Supplies",
+                "placeholder": "",
+                "prepend": "",
+                "append": "",
+                "maxlength": ""
+            },
+            {
+                "key": "field_6b17fd0413a50",
+                "label": "Additional Supplies Right Content",
+                "name": "additional_supplies_right_content",
+                "type": "wysiwyg",
+                "instructions": "",
+                "required": 0,
+                "conditional_logic": 0,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "<ul>\r\n    <li>Antique Bar Rental, Allen Park, MI<\/li>\r\n    <li>Bar and Dance Floor Rentals Allen Park, MI<\/li>\r\n    <li>Barrel Bar Rentals<\/li>\r\n    <li>Barn Wedding Bar Rentals<\/li>\r\n    <li>Black and White Dance Floor Rentals Allen Park, MI<\/li>\r\n    <li>Checkerboard Dance Floor Rentals<\/li>\r\n    <li>Company Party<\/li>\r\n    <li>Corporate Events<\/li>\r\n    <li>Dance Floor Rental Allen Park, MI<\/li>\r\n    <li>Event Carpeting Allen Park, MI<\/li>\r\n    <li>Event Floor Rental Near Me<\/li>\r\n    <li>Event Floor Rentals Allen Park, MI<\/li>\r\n    <li>Event Flooring for Tents<\/li>\r\n    <li>Farm Table Rentals<\/li>\r\n    <li>Festivals<\/li>\r\n    <li>Graduations<\/li>\r\n    <li>Groundbreaking Platform Rentals<\/li>\r\n    <li>Harvest Tables<\/li>\r\n    <li>Outdoor Bar Made from Pallets<\/li>\r\n    <li>Outdoor Dance Floor Rentals<\/li>\r\n    <li>Outdoor Stages Allen Park, MI<\/li>\r\n    <li>Pallet Bar Rentals Allen Park, MI<\/li>\r\n    <li>Pallet Bar with Lights<\/li>\r\n    <li>Parquet Dance Floor Rental, Allen Park, MI<\/li>\r\n    <li>Parties<\/li>\r\n    <li>Portable Stage Riser Rentals Allen Park, MI<\/li>\r\n    <li>Raised Platform Rentals Allen Park, MI<\/li>\r\n    <li>Receptions<\/li>\r\n    <li>Rustic Bar Rentals, Allen Park, MI<\/li>\r\n    <li>Rustic Table Rentals Allen Park, MI<\/li>\r\n    <li>Special Event<\/li>\r\n    <li>Stage Rental Allen Park, MI<\/li>\r\n    <li>Stage Risers<\/li>\r\n    <li>Stage Set-Up and Take Down Allen Park, MI<\/li>\r\n    <li>Stage Skirts\/Skirting Rental<\/li>\r\n    <li>Teakwood Dance Floor Rental<\/li>\r\n    <li>Temporary Flooring Rental Allen Park, MI<\/li>\r\n    <li>Tent and Event Floor Rental<\/li>\r\n    <li>Tent and Platform Rentals Allen Park, MI<\/li>\r\n    <li>Tent and Stage Riser Rental Allen Park, MI<\/li>\r\n    <li>Trade Shows<\/li>\r\n    <li>Weddings<\/li>\r\n    <li>Wood Table Rentals for Barn Weddings<\/li>\r\n<\/ul>",
+                "tabs": "all",
+                "toolbar": "full",
+                "media_upload": 1,
+                "delay": 0
+            }
+        ],
+        "location": [
+            [
+                {
+                    "param": "page_template",
+                    "operator": "==",
+                    "value": "page-templates/dance-floor-rentals.php"
+                }
+            ]
+        ],
+        "menu_order": 0,
+        "position": "normal",
+        "style": "default",
+        "label_placement": "top",
+        "instruction_placement": "label",
+        "hide_on_screen": "",
+        "active": true,
+        "description": ""
     }
 ]
